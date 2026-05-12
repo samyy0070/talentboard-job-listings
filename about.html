@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About TalentBoard and its developer Samir Fayyaz, Computer Science student at Baku Engineering University.">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <title>About | TalentBoard</title>
+</head>
+<body>
+  <nav class="navbar">
+    <a class="logo" href="index.html" aria-label="TalentBoard home">
+      <img src="images/logo.png" alt="TalentBoard Logo">
+      <span>TalentBoard</span>
+    </a>
+    <div class="nav-links"><a href="index.html">Home</a><a href="jobs.html">Jobs</a><a href="about.html" class="active">About</a><a href="guide.html">Guide</a></div>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">🌙</button>
+  </nav>
+  <main class="page-shell reveal about-page">
+    <p class="eyebrow">About The Project</p>
+    <h1>A professional job-board interface built for Web Technology.</h1>
+    <p>TalentBoard was developed as an individual Web Technology project based on the Frontend Mentor “Job listings with filtering” challenge. The goal was not only to recreate the required filtering experience, but to present it as a polished career platform with a professional visual identity.</p>
+    <div class="profile-card"><div class="profile-avatar">SF</div><div><h2>Built by Samir Fayyaz</h2><p>Student of Computer Science at Baku Engineering University. This project demonstrates practical front-end development skills through structured HTML, modern CSS, JavaScript DOM manipulation, JSON data rendering, filtering logic, and user-focused interface design.</p></div></div>
+    <div class="info-grid rich-grid">
+      <article><h2>Project Purpose</h2><p>The platform helps users explore job opportunities and refine listings through meaningful filters such as role, seniority level, programming language, and development tools.</p></article>
+      <article><h2>Development Approach</h2><p>The page content is generated from a local JSON file. JavaScript reads the data, creates job cards dynamically, and updates the interface whenever the user searches, adds filters, removes filters, or clears the selection.</p></article>
+      <article><h2>Professional Theme</h2><p>The design uses a corporate blue color palette, card-based layout, clean spacing, and hiring-platform style content to create a LinkedIn-inspired experience without copying any specific website.</p></article>
+      <article><h2>Learning Outcome</h2><p>The project strengthened core front-end concepts: semantic structure, reusable CSS components, event handling, arrays, filtering methods, local storage, accessibility states, and clean project organization.</p></article>
+    </div>
+    <section class="statement-box"><h2>Project Statement</h2><p>This work reflects a practical understanding of how real recruitment interfaces organize information. The focus is on clarity, usability, and reliable filtering rather than decoration for decoration’s sake. Glitter is not a feature; useful behavior is.</p></section>
+  </main>
+  <footer class="footer"><p>Built by Samir Fayyaz for Web Technology Individual Work.</p></footer>
+  <script src="./theme.js"></script>
+  
+</body>
+</html>

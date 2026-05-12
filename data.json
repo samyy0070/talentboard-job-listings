@@ -1,0 +1,371 @@
+[
+  {
+    "id": 1,
+    "company": "Northstar Labs",
+    "logo": "./images/photosnap.svg",
+    "new": true,
+    "featured": true,
+    "position": "Senior Frontend Developer",
+    "role": "Frontend",
+    "level": "Senior",
+    "postedAt": "1d ago",
+    "contract": "Full Time",
+    "location": "Remote",
+    "languages": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tools": [
+      "React",
+      "TypeScript"
+    ]
+  },
+  {
+    "id": 2,
+    "company": "Atlas Digital",
+    "logo": "./images/manage.svg",
+    "new": true,
+    "featured": true,
+    "position": "Full Stack Developer",
+    "role": "Fullstack",
+    "level": "Midweight",
+    "postedAt": "1d ago",
+    "contract": "Full Time",
+    "location": "Hybrid",
+    "languages": [
+      "JavaScript",
+      "Python"
+    ],
+    "tools": [
+      "React",
+      "Django"
+    ]
+  },
+  {
+    "id": 3,
+    "company": "BluePeak Finance",
+    "logo": "./images/account.svg",
+    "new": true,
+    "featured": false,
+    "position": "Junior Frontend Developer",
+    "role": "Frontend",
+    "level": "Junior",
+    "postedAt": "2d ago",
+    "contract": "Part Time",
+    "location": "Remote",
+    "languages": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tools": [
+      "Sass"
+    ]
+  },
+  {
+    "id": 4,
+    "company": "HomeGrid Systems",
+    "logo": "./images/myhome.svg",
+    "new": false,
+    "featured": false,
+    "position": "UI Developer",
+    "role": "Frontend",
+    "level": "Junior",
+    "postedAt": "3d ago",
+    "contract": "Contract",
+    "location": "On-site",
+    "languages": [
+      "CSS",
+      "JavaScript"
+    ],
+    "tools": [
+      "Vue"
+    ]
+  },
+  {
+    "id": 5,
+    "company": "Loop Creative Studio",
+    "logo": "./images/loop-studios.svg",
+    "new": false,
+    "featured": true,
+    "position": "Software Engineer",
+    "role": "Fullstack",
+    "level": "Midweight",
+    "postedAt": "5d ago",
+    "contract": "Full Time",
+    "location": "Worldwide",
+    "languages": [
+      "JavaScript",
+      "Ruby"
+    ],
+    "tools": [
+      "React",
+      "Sass"
+    ]
+  },
+  {
+    "id": 6,
+    "company": "FaceIt Analytics",
+    "logo": "./images/faceit.svg",
+    "new": false,
+    "featured": false,
+    "position": "Backend Developer",
+    "role": "Backend",
+    "level": "Junior",
+    "postedAt": "1w ago",
+    "contract": "Full Time",
+    "location": "UK Only",
+    "languages": [
+      "Ruby"
+    ],
+    "tools": [
+      "RoR"
+    ]
+  },
+  {
+    "id": 7,
+    "company": "Shortly Cloud",
+    "logo": "./images/shortly.svg",
+    "new": false,
+    "featured": false,
+    "position": "Frontend Engineer",
+    "role": "Frontend",
+    "level": "Junior",
+    "postedAt": "1w ago",
+    "contract": "Full Time",
+    "location": "Worldwide",
+    "languages": [
+      "HTML",
+      "JavaScript"
+    ],
+    "tools": [
+      "Sass"
+    ]
+  },
+  {
+    "id": 8,
+    "company": "InsureTech Group",
+    "logo": "./images/insure.svg",
+    "new": false,
+    "featured": false,
+    "position": "Vue Developer",
+    "role": "Frontend",
+    "level": "Midweight",
+    "postedAt": "2w ago",
+    "contract": "Full Time",
+    "location": "Remote",
+    "languages": [
+      "JavaScript"
+    ],
+    "tools": [
+      "Vue",
+      "Sass"
+    ]
+  },
+  {
+    "id": 9,
+    "company": "Eyecam AI",
+    "logo": "./images/eyecam-co.svg",
+    "new": true,
+    "featured": false,
+    "position": "Full Stack Engineer",
+    "role": "Fullstack",
+    "level": "Senior",
+    "postedAt": "2w ago",
+    "contract": "Full Time",
+    "location": "Worldwide",
+    "languages": [
+      "JavaScript",
+      "Python"
+    ],
+    "tools": [
+      "Django",
+      "React"
+    ]
+  },
+  {
+    "id": 10,
+    "company": "AirFlow Solutions",
+    "logo": "./images/the-air-filter-company.svg",
+    "new": false,
+    "featured": false,
+    "position": "React Frontend Developer",
+    "role": "Frontend",
+    "level": "Junior",
+    "postedAt": "3w ago",
+    "contract": "Part Time",
+    "location": "Remote",
+    "languages": [
+      "JavaScript"
+    ],
+    "tools": [
+      "React",
+      "Sass"
+    ]
+  },
+  {
+    "id": 11,
+    "company": "LinkedPath Careers",
+    "logo": "./images/photosnap.svg",
+    "new": true,
+    "featured": true,
+    "position": "Product Frontend Engineer",
+    "role": "Frontend",
+    "level": "Senior",
+    "postedAt": "3d ago",
+    "contract": "Full Time",
+    "location": "Hybrid",
+    "languages": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tools": [
+      "React",
+      "TypeScript"
+    ]
+  },
+  {
+    "id": 12,
+    "company": "NovaHire Technologies",
+    "logo": "./images/manage.svg",
+    "new": false,
+    "featured": false,
+    "position": "Junior JavaScript Developer",
+    "role": "Frontend",
+    "level": "Junior",
+    "postedAt": "4d ago",
+    "contract": "Internship",
+    "location": "Remote",
+    "languages": [
+      "JavaScript",
+      "HTML"
+    ],
+    "tools": [
+      "React"
+    ]
+  },
+  {
+    "id": 13,
+    "company": "DataNest Studio",
+    "logo": "./images/account.svg",
+    "new": false,
+    "featured": false,
+    "position": "Python Backend Engineer",
+    "role": "Backend",
+    "level": "Midweight",
+    "postedAt": "6d ago",
+    "contract": "Full Time",
+    "location": "Remote",
+    "languages": [
+      "Python"
+    ],
+    "tools": [
+      "Django"
+    ]
+  },
+  {
+    "id": 14,
+    "company": "CloudBridge Global",
+    "logo": "./images/myhome.svg",
+    "new": true,
+    "featured": false,
+    "position": "Full Stack Web Developer",
+    "role": "Fullstack",
+    "level": "Senior",
+    "postedAt": "1w ago",
+    "contract": "Full Time",
+    "location": "Worldwide",
+    "languages": [
+      "JavaScript",
+      "Python"
+    ],
+    "tools": [
+      "React",
+      "Vue"
+    ]
+  },
+  {
+    "id": 15,
+    "company": "PixelWorks Agency",
+    "logo": "./images/loop-studios.svg",
+    "new": false,
+    "featured": false,
+    "position": "Creative Frontend Developer",
+    "role": "Frontend",
+    "level": "Midweight",
+    "postedAt": "2w ago",
+    "contract": "Contract",
+    "location": "Remote",
+    "languages": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tools": [
+      "Sass",
+      "Vue"
+    ]
+  },
+  {
+    "id": 16,
+    "company": "SecurePay Systems",
+    "logo": "./images/faceit.svg",
+    "new": false,
+    "featured": true,
+    "position": "Senior Backend Developer",
+    "role": "Backend",
+    "level": "Senior",
+    "postedAt": "2w ago",
+    "contract": "Full Time",
+    "location": "Hybrid",
+    "languages": [
+      "Python",
+      "Ruby"
+    ],
+    "tools": [
+      "Django",
+      "RoR"
+    ]
+  },
+  {
+    "id": 17,
+    "company": "BrightDesk",
+    "logo": "./images/shortly.svg",
+    "new": false,
+    "featured": false,
+    "position": "Web Application Developer",
+    "role": "Fullstack",
+    "level": "Junior",
+    "postedAt": "3w ago",
+    "contract": "Part Time",
+    "location": "Remote",
+    "languages": [
+      "JavaScript"
+    ],
+    "tools": [
+      "React",
+      "Django"
+    ]
+  },
+  {
+    "id": 18,
+    "company": "EduFlow Global",
+    "logo": "./images/insure.svg",
+    "new": true,
+    "featured": false,
+    "position": "Frontend Intern",
+    "role": "Frontend",
+    "level": "Junior",
+    "postedAt": "1mo ago",
+    "contract": "Internship",
+    "location": "Remote",
+    "languages": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tools": []
+  }
+]

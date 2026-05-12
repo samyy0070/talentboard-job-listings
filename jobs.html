@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Filter professional job listings by title, company, role, level, language and tools.">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <title>Jobs | TalentBoard</title>
+</head>
+<body>
+  <nav class="navbar">
+    <a class="logo" href="index.html" aria-label="TalentBoard home">
+      <img src="images/logo.png" alt="TalentBoard Logo">
+      <span>TalentBoard</span>
+    </a>
+    <div class="nav-links"><a href="index.html">Home</a><a href="jobs.html" class="active">Jobs</a><a href="about.html">About</a><a href="guide.html">Guide</a></div>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">🌙</button>
+  </nav>
+  <header class="jobs-header">
+    <div class="jobs-header-inner reveal"><p class="eyebrow">TalentBoard Jobs</p><h1>Browse curated development roles</h1><p>Search by company, title, location, language, or tool. Click any tag to build a precise filter list.</p></div>
+  </header>
+  <main class="jobs-main">
+    <div class="jobs-toolbar">
+      <div class="search-box">
+        <label for="jobSearch">Search jobs</label>
+        <input
+          type="text"
+          id="jobSearch"
+          placeholder="Search title, company, location..."
+        />
+      </div>
+
+      <div class="filter-dropdown">
+        <button class="filter-toggle" id="filterToggle" type="button">
+          ⚙️ Filters
+        </button>
+
+        <div class="filter-menu" id="filterMenu">
+          <h3>Filter jobs</h3>
+
+          <div class="filter-group">
+            <p>Position</p>
+            <button data-filter="Frontend">Frontend</button>
+            <button data-filter="Backend">Backend</button>
+            <button data-filter="Fullstack">Fullstack</button>
+            <button data-filter="Design">Design</button>
+          </div>
+
+          <div class="filter-group">
+            <p>Skills</p>
+            <button data-filter="HTML">HTML</button>
+            <button data-filter="CSS">CSS</button>
+            <button data-filter="JavaScript">JavaScript</button>
+            <button data-filter="React">React</button>
+            <button data-filter="Node.js">Node.js</button>
+          </div>
+
+          <button class="clear-menu-btn" id="clearMenuFilters">
+            Clear filters
+          </button>
+        </div>
+      </div>
+
+      <div class="jobs-count-card">
+        <strong id="jobsCount">0 jobs found</strong>
+        <span id="filtersCount">0 active filters</span>
+      </div>
+    </div>
+    <section class="filter-panel hidden" id="filterPanel" aria-live="polite"><div class="selected-filters" id="selectedFilters"></div><button class="clear-btn" id="clearFilters" type="button">Clear all</button></section>
+    <section class="jobs-list" id="jobsList" aria-live="polite"></section>
+    <section class="empty-state hidden" id="emptyState"><h2>No jobs found</h2><p>Try removing a filter or changing your search keyword.</p><button class="btn primary" id="resetFromEmpty" type="button">Reset filters</button></section>
+  </main>
+  <footer class="footer"><p>Built by Samir Fayyaz for Web Technology Individual Work.</p></footer>
+  <script src="./theme.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>

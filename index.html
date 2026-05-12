@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A professional job discovery project built with HTML, CSS and JavaScript.">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <title>TalentBoard | Professional Job Listings</title>
+</head>
+<body>
+  <nav class="navbar">
+    <a class="logo" href="index.html" aria-label="TalentBoard home">
+      <img src="images/logo.png" alt="TalentBoard Logo">
+      <span>TalentBoard</span>
+    </a>
+    <div class="nav-links"><a href="index.html" class="active">Home</a><a href="jobs.html">Jobs</a><a href="about.html">About</a><a href="guide.html">Guide</a></div>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">🌙</button>
+  </nav>
+  <header class="hero professional-hero">
+    <div class="hero-content reveal">
+      <p class="eyebrow">Professional Job Discovery Platform</p>
+      <h1>Connect with curated technology opportunities.</h1>
+      <p class="hero-text">TalentBoard is a modern job listings interface inspired by professional recruitment platforms. It helps users explore roles, compare opportunities, and narrow results through smart category-based filtering.</p>
+      <div class="hero-actions"><a class="btn primary" href="jobs.html">Explore Open Roles</a><a class="btn secondary" href="about.html">View Project Profile</a></div>
+    </div>
+    <div class="hero-card reveal delay-1" aria-label="Platform highlights">
+      <div class="metric"><strong>18</strong><span>Curated roles</span></div>
+      <div class="metric"><strong>5</strong><span>Career levels</span></div>
+      <div class="metric"><strong>Global</strong><span>Remote & hybrid jobs</span></div>
+    </div>
+  </header>
+  <main>
+    <section class="section reveal">
+      <div class="section-heading"><p class="eyebrow">Why TalentBoard</p><h2>A cleaner way to explore developer roles</h2></div>
+      <div class="feature-grid home-features">
+        <article class="feature-card"><span>💼</span><h3>Professional Listings</h3><p>Each card presents the company, role, contract type, location, and required technical stack in a clear hiring-style format.</p></article>
+        <article class="feature-card"><span>🎯</span><h3>Smart Matching</h3><p>Users can combine tags such as role, level, language, and tools to quickly reach relevant opportunities.</p></article>
+        <article class="feature-card"><span>🔎</span><h3>Keyword Search</h3><p>The search field checks job titles, companies, locations, tools, and languages for faster discovery.</p></article>
+        <article class="feature-card"><span>📊</span><h3>Result Summary</h3><p>The interface shows how many jobs match the current search and how many filters are active.</p></article>
+      </div>
+    </section>
+    <section class="section split-section reveal"><div><p class="eyebrow">Student Project</p><h2>Designed as a practical Web Technology submission</h2><p>This project applies HTML for structure, CSS for a polished professional interface, and JavaScript for live data rendering, filtering, search, and interface behavior.</p></div><a class="btn primary" href="guide.html">Read the Guide</a></section>
+  </main>
+  <footer class="footer"><p>Built by Samir Fayyaz for Web Technology Individual Work.</p></footer>
+  <script src="./theme.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guide for using and reviewing the TalentBoard job filtering project.">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <title>Guide | TalentBoard</title>
+</head>
+<body>
+  <nav class="navbar">
+    <a class="logo" href="index.html" aria-label="TalentBoard home">
+      <img src="images/logo.png" alt="TalentBoard Logo">
+      <span>TalentBoard</span>
+    </a>
+    <div class="nav-links"><a href="index.html">Home</a><a href="jobs.html">Jobs</a><a href="about.html">About</a><a href="guide.html" class="active">Guide</a></div>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">🌙</button>
+  </nav>
+  <main class="page-shell reveal guide-page">
+    <p class="eyebrow">User & Code Guide</p>
+    <h1>How TalentBoard works</h1>
+    <p>This guide explains how to use the job board and how the main JavaScript logic works behind the interface.</p>
+    <section class="guide-block"><h2>For users</h2><div class="steps expanded-steps"><article><span>01</span><h3>Open the jobs page</h3><p>Click “Explore Open Roles” or use the navigation bar to open the Jobs page.</p></article><article><span>02</span><h3>Search quickly</h3><p>Type a job title, company name, location, programming language, or tool in the search bar.</p></article><article><span>03</span><h3>Select filters</h3><p>Click tags such as Frontend, Senior, JavaScript, React, Python, Django, Vue, or Sass. Multiple filters can be active together.</p></article><article><span>04</span><h3>Review results</h3><p>The counter updates instantly and only matching job cards remain visible.</p></article><article><span>05</span><h3>Remove one filter</h3><p>Use the small remove button beside a selected filter to delete only that filter.</p></article><article><span>06</span><h3>Clear everything</h3><p>Use “Clear all” or “Reset filters” to return to the full job list.</p></article></div></section>
+    <section class="guide-block"><h2>For code review</h2><div class="code-notes"><article><h3>data.json</h3><p>Stores all job information: company, logo, position, role, level, contract, location, languages, and tools.</p></article><article><h3>script.js</h3><p>Fetches job data, renders cards, tracks active filters, handles search input, updates counters, and controls the empty state.</p></article><article><h3>style.css</h3><p>Defines the professional theme, layout system, job cards, filter chips, page sections, animations, and mobile breakpoints.</p></article><article><h3>theme.js</h3><p>Controls the theme switcher and saves the selected theme in local storage.</p></article></div></section>
+    <section class="statement-box"><h2>Filtering logic in simple words</h2><p>Every job has a list of searchable tags. When the user selects filters, JavaScript checks whether each job contains every selected tag. If it does, the job stays visible. If not, it disappears. Ruthless, but fair.</p></section>
+  </main>
+  <footer class="footer"><p>Built by Samir Fayyaz for Web Technology Individual Work.</p></footer>
+  <script src="./theme.js"></script>
+  
+</body>
+</html>
